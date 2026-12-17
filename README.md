@@ -9,7 +9,10 @@ Both support Elden Ring 1.17, 1.17.1 and 1.17.2, including the Japanese executab
 
 ## Downloads and changelog
 
-The latest builds are on the [Releases](https://github.com/ArialSenki/Tarnished/releases) page and on Nexus. [CHANGELOG.md](CHANGELOG.md) lists every version, as on Nexus. Player instructions are in `assets/README-*.txt`, which ship in each download.
+- [Download Tarnished HUD on Nexus Mods](https://www.nexusmods.com/eldenring/mods/11123?tab=files).
+- [Download Tarnished Vitals on Nexus Mods](https://www.nexusmods.com/eldenring/mods/11105?tab=files).
+
+The [GitHub releases](https://github.com/ArialSenki/Tarnished/releases) hold older downloads. The two mods have separate version numbers; use the Nexus file page for the current build of each. See [CHANGELOG.md](CHANGELOG.md) for project history and the README inside each download for the instructions for that build.
 
 ## Build
 
