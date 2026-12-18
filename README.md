@@ -1,5 +1,9 @@
 # Tarnished HUD and Tarnished Vitals
 
+**Tarnished HUD build 7** · [Download ZIP](https://github.com/ArialSenki/Tarnished/releases/download/hud-build7/TarnishedHUD-build7.zip) · [Source](https://github.com/ArialSenki/Tarnished/tree/hud-build7) · [Release notes](https://github.com/ArialSenki/Tarnished/releases/tag/hud-build7) · [Nexus Mods](https://www.nexusmods.com/eldenring/mods/11123?tab=files)
+
+**Tarnished Vitals v6** · [Download ZIP](https://github.com/ArialSenki/Tarnished/releases/download/vitals-6/TarnishedVitals-v6.zip) · [Source](https://github.com/ArialSenki/Tarnished/tree/vitals-6) · [Release notes](https://github.com/ArialSenki/Tarnished/releases/tag/vitals-6) · [Nexus Mods](https://www.nexusmods.com/eldenring/mods/11105?tab=files)
+
 Two Elden Ring mods, both offline only with Easy Anti-Cheat disabled.
 
 - **Tarnished HUD** sets the visual width of the HP, FP and stamina bars independently. It never changes your real values. [Nexus page](https://www.nexusmods.com/eldenring/mods/11123)
@@ -7,12 +11,9 @@ Two Elden Ring mods, both offline only with Easy Anti-Cheat disabled.
 
 Both support Elden Ring 1.17, 1.17.1 and 1.17.2, including the Japanese executables, with one DLL.
 
-## Downloads and changelog
+## Changelog
 
-- [Download Tarnished HUD on Nexus Mods](https://www.nexusmods.com/eldenring/mods/11123?tab=files).
-- [Download Tarnished Vitals on Nexus Mods](https://www.nexusmods.com/eldenring/mods/11105?tab=files).
-
-The [GitHub releases](https://github.com/ArialSenki/Tarnished/releases) hold older downloads. The two mods have separate version numbers; use the Nexus file page for the current build of each. See [CHANGELOG.md](CHANGELOG.md) for project history and the README inside each download for the instructions for that build.
+The mods have separate version numbers. See [CHANGELOG.md](CHANGELOG.md) for the history of both mods. Each ZIP includes its own installation guide.
 
 ## Build
 
