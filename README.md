@@ -1,5 +1,7 @@
 # Tarnished HUD and Tarnished Vitals
 
+[Release history / Historial](HISTORY.md)
+
 | Which mod do I need? | Guide | Settings |
 | --- | --- | --- |
 | I want shorter bars with the same stats. | [HUD](assets/README-TarnishedHUD.txt) | [HUD INI](assets/TarnishedHUD.ini) |
