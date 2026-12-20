@@ -34,13 +34,10 @@ That produces `out\TarnishedHUD.dll`, `out\TarnishedVitals.dll` and `out\BarMods
 
 ## Layout
 
-| Path | What it is |
-|---|---|
-| `src/TarnishedVitals.c` | Tarnished HUD |
-| `src/gfx_patch.h` | The bar layout, applied in memory while the game loads its HUD |
-| `src/vitals/TarnishedVitals.c` | Tarnished Vitals |
-| `src/audit.c` | The offline audit tool |
-| `assets/` | The INI and README of each mod |
+- [`src/TarnishedVitals.c`](src/TarnishedVitals.c) builds **Tarnished HUD**. The [layout patch](src/gfx_patch.h) runs in memory while the game loads its HUD.
+- [`src/vitals/TarnishedVitals.c`](src/vitals/TarnishedVitals.c) builds **Tarnished Vitals**.
+- [`src/audit.c`](src/audit.c) builds the offline check.
+- [`assets/`](assets) contains the INI and README for each mod.
 
 No game files are included.
 
