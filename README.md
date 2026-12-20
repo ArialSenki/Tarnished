@@ -1,28 +1,24 @@
-# Tarnished HUD and Tarnished Vitals
+# Tarnished HUD & Tarnished Vitals
 
-[Release history / Historial](HISTORY.md)
+[Español](README.es.md) · [Release history](HISTORY.md) · [Changes](CHANGELOG.md) · [Build](#build) · [Get help](https://github.com/ArialSenki/Tarnished/issues)
 
-| Which mod do I need? | Guide | Settings |
+Two independent Elden Ring mods. **HUD** changes how long the bars look. **Vitals** changes the values behind them. For example, shorten the blue bar with HUD or increase your maximum FP with Vitals.
+
+| Mod | Download | Guide and settings |
 | --- | --- | --- |
-| I want shorter bars with the same stats. | [HUD](assets/README-TarnishedHUD.txt) | [HUD INI](assets/TarnishedHUD.ini) |
-| I want more stamina or faster recovery. | [Vitals](assets/README-TarnishedVitals.txt) | [Vitals INI](assets/TarnishedVitals.ini) |
+| [Tarnished HUD · build 7](https://github.com/ArialSenki/Tarnished/releases/tag/hud-build7) | **[ZIP](https://github.com/ArialSenki/Tarnished/releases/download/hud-build7/TarnishedHUD-build7.zip)** · [Nexus](https://www.nexusmods.com/eldenring/mods/11123?tab=files) | [Guide](assets/README-TarnishedHUD.txt) · [HUD INI](assets/TarnishedHUD.ini) |
+| [Tarnished Vitals · v6](https://github.com/ArialSenki/Tarnished/releases/tag/vitals-6) | **[ZIP](https://github.com/ArialSenki/Tarnished/releases/download/vitals-6/TarnishedVitals-v6.zip)** · [Nexus](https://www.nexusmods.com/eldenring/mods/11105?tab=files) | [Guide](assets/README-TarnishedVitals.txt) · [Vitals INI](assets/TarnishedVitals.ini) |
 
-**¿Cuál descargo?** HUD cambia el tamaño de las barras. Vitals cambia los valores y la regeneración. Cada uno tiene su propio ZIP. Juega sin conexión y con Easy Anti-Cheat desactivado.
+**Offline only, with Easy Anti-Cheat disabled.** Both mods support Elden Ring on PC, versions 1.17, 1.17.1 and 1.17.2, including the Japanese executables for the last two. They have separate releases, so check the name as well as the version.
 
-**Tarnished HUD build 7** · [Download ZIP](https://github.com/ArialSenki/Tarnished/releases/download/hud-build7/TarnishedHUD-build7.zip) · [Source](https://github.com/ArialSenki/Tarnished/tree/hud-build7) · [Release notes](https://github.com/ArialSenki/Tarnished/releases/tag/hud-build7) · [Nexus Mods](https://www.nexusmods.com/eldenring/mods/11123?tab=files)
+## Install and configure
 
-**Tarnished Vitals v6** · [Download ZIP](https://github.com/ArialSenki/Tarnished/releases/download/vitals-6/TarnishedVitals-v6.zip) · [Source](https://github.com/ArialSenki/Tarnished/tree/vitals-6) · [Release notes](https://github.com/ArialSenki/Tarnished/releases/tag/vitals-6) · [Nexus Mods](https://www.nexusmods.com/eldenring/mods/11105?tab=files)
+1. Back up your saves and INIs. Install each ZIP separately in MO2 with Elden Ring DLL support. Keep the matching DLL and INI together under `DLLs`. For other loaders, open the guide for that mod.
+2. For a shorter FP bar, set `FPWidth=0.75` under `[BarSize]` in `TarnishedHUD.ini`. Your FP stays the same.
+3. For more stamina, set `ModifyMaximum=1` and `MaximumMultiplier=1.20` under `[Stamina]` in `TarnishedVitals.ini`. Check the other options in the INI before loading a save.
+4. You can use HUD and Vitals together. Choose **either HUD or Adaptive Bar Scaling** because both change the same bars. Vitals works with either one.
 
-Two Elden Ring mods, both offline only with Easy Anti-Cheat disabled.
-
-- **Tarnished HUD** sets the visual width of the HP, FP and stamina bars independently. It never changes your real values. [Nexus page](https://www.nexusmods.com/eldenring/mods/11123)
-- **Tarnished Vitals** customizes health, FP and stamina through an INI file: maximum values and regeneration. [Nexus page](https://www.nexusmods.com/eldenring/mods/11105)
-
-Both support Elden Ring 1.17, 1.17.1 and 1.17.2, including the Japanese executables, with one DLL.
-
-## Changelog
-
-The mods have separate version numbers. See [CHANGELOG.md](CHANGELOG.md) for the history of both mods. Each ZIP includes its own installation guide.
+To remove a mod, close the game and disable its entry or remove its own DLL and INI. Keep your backups. For help, tell me which of the two you use, its version, the game build, your loader and the options you changed.
 
 ## Build
 
