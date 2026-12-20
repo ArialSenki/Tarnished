@@ -1,0 +1,49 @@
+name: Bug report / Informar de un problema
+description: Help me reproduce a problem with Tarnished HUD or Vitals.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. You can write in English or Spanish. Puedes escribir en español.
+        [Setup and troubleshooting](https://github.com/ArialSenki/Tarnished/blob/main/README.md#install-and-configure) · [Guía en español](https://github.com/ArialSenki/Tarnished/blob/main/README.es.md) · [Existing reports / Incidencias](https://github.com/ArialSenki/Tarnished/issues)
+
+        Please keep private paths, keys, saves and crash dumps out of this public report.
+        Evita publicar rutas personales, claves, partidas y volcados de memoria.
+  - type: input
+    id: version
+    attributes:
+      label: Mod and version / Mod y versión
+      placeholder: HUD build 7 or Vitals v6
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game build and platform / Versión del juego y plataforma
+      placeholder: Elden Ring 1.17.2, Steam, Windows 11
+    validations:
+      required: true
+  - type: input
+    id: loader
+    attributes:
+      label: Loader and version / Cargador y versión
+      placeholder: MO2 Revamped, Mod Engine or another loader
+  - type: textarea
+    id: setup
+    attributes:
+      label: Bars and settings / Barras y ajustes
+      description: Which bar changed? Include the INI section and the settings you changed. Mention other HUD or regeneration mods.
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps and result / Pasos y resultado
+      description: What did you do, what did you expect and what happened? ¿Qué hiciste, qué esperabas y qué pasó?
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Relevant log lines / Líneas del registro
+      description: Optional. Review the excerpt first. Opcional. Revisa el fragmento antes de enviarlo.
+      render: text
