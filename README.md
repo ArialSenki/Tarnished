@@ -1,5 +1,12 @@
 # Tarnished HUD and Tarnished Vitals
 
+| Which mod do I need? | Guide | Settings |
+| --- | --- | --- |
+| I want shorter bars with the same stats. | [HUD](assets/README-TarnishedHUD.txt) | [HUD INI](assets/TarnishedHUD.ini) |
+| I want more stamina or faster recovery. | [Vitals](assets/README-TarnishedVitals.txt) | [Vitals INI](assets/TarnishedVitals.ini) |
+
+**¿Cuál descargo?** HUD cambia el tamaño de las barras. Vitals cambia los valores y la regeneración. Cada uno tiene su propio ZIP. Juega sin conexión y con Easy Anti-Cheat desactivado.
+
 **Tarnished HUD build 7** · [Download ZIP](https://github.com/ArialSenki/Tarnished/releases/download/hud-build7/TarnishedHUD-build7.zip) · [Source](https://github.com/ArialSenki/Tarnished/tree/hud-build7) · [Release notes](https://github.com/ArialSenki/Tarnished/releases/tag/hud-build7) · [Nexus Mods](https://www.nexusmods.com/eldenring/mods/11123?tab=files)
 
 **Tarnished Vitals v6** · [Download ZIP](https://github.com/ArialSenki/Tarnished/releases/download/vitals-6/TarnishedVitals-v6.zip) · [Source](https://github.com/ArialSenki/Tarnished/tree/vitals-6) · [Release notes](https://github.com/ArialSenki/Tarnished/releases/tag/vitals-6) · [Nexus Mods](https://www.nexusmods.com/eldenring/mods/11105?tab=files)
