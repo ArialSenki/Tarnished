@@ -1,6 +1,6 @@
 # Tarnished HUD & Tarnished Vitals
 
-[Español](README.es.md) · [Release history](HISTORY.md) · [Changes](CHANGELOG.md) · [Build](#build) · [Get help](https://github.com/ArialSenki/Tarnished/issues)
+[Release history](HISTORY.md) · [Changes](CHANGELOG.md) · [Build](#build) · [Get help](https://github.com/ArialSenki/Tarnished/issues)
 
 Two independent Elden Ring mods. **HUD** changes how long the bars look. **Vitals** changes the values behind them. For example, shorten the blue bar with HUD or increase your maximum FP with Vitals.
 
@@ -19,6 +19,12 @@ Two independent Elden Ring mods. **HUD** changes how long the bars look. **Vital
 4. You can use HUD and Vitals together. Choose **either HUD or Adaptive Bar Scaling** because both change the same bars. Vitals works with either one.
 
 To remove a mod, close the game and disable its entry or remove its own DLL and INI. Keep your backups. For help, tell me which of the two you use, its version, the game build, your loader and the options you changed.
+
+## Looking for an older file?
+
+I’ve kept [Tarnished HUD builds 1–4](https://www.nexusmods.com/eldenring/mods/11123?tab=files) on Nexus only. Those downloads include modified Elden Ring menu files (`.gfx`). I haven’t confirmed permission to redistribute the game’s original interface assets on GitHub. From build 5 onward, HUD makes its changes in memory.
+
+Two Vitals downloads share the number `2`. Check the [file numbers and game versions](HISTORY.md#early-vitals-files) before choosing one.
 
 ## Build
 
